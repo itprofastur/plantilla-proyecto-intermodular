@@ -46,11 +46,11 @@
 -
 
 ## 5. Boceto
-🧭 Haz una foto de un dibujo a mano de la pantalla principal y guárdala en `docs/img/01-boceto.jpg`. No se evalúa la estética.
+🧭 Haz una foto de un dibujo a mano de la pantalla principal y guárdala en `docs/01-boceto.jpg`. No se evalúa la estética.
 
 > 💡 **Ejemplo ReservAula:** Foto de un folio con la semana del aula dibujada como una tabla: días en columnas y horas en filas.
 
-![Boceto](img/01-boceto.jpg)
+![Boceto](01-boceto.jpg)
 
 ## 6. Supuestos y dudas para el cliente
 
