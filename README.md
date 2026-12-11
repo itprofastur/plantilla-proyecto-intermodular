@@ -8,7 +8,7 @@
 |---|---|---|
 | | | |
 
-![Captura principal](docs/img/captura-principal.png)
+![Captura principal](docs/captura-principal.png)
 
 ## Qué problema resuelve
 [2-3 líneas: problema, para quién, qué aporta]
